@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/img/logo.svg" alt="Logo SwiftStore" width="132">
+  <img src="assets/img/logo.png" alt="Logo SwiftStore" width="140">
 </p>
 
 <h1 align="center">SwiftStore</h1>
@@ -186,7 +186,7 @@ swiftstore/
 ├── assets/
 │   ├── css/style.css       Semua styling (tema gelap/terang, sidebar, responsif)
 │   ├── js/app.js           Interaksi UI (tema, sidebar, preview bukti)
-│   ├── img/logo.svg        Logo aplikasi
+│   ├── img/logo.png        Logo aplikasi
 │   └── uploads/            Foto listing & bukti bayar (isi privat tidak di-commit)
 ├── bin/
 │   └── process_notifications.php  Worker CLI pengiriman email/WhatsApp

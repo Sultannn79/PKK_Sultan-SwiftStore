@@ -57,7 +57,7 @@ $curUri  = urlencode($_SERVER['REQUEST_URI'] ?? ($base . 'index.php'));
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="<?= $base ?>assets/img/logo.svg">
+<link rel="icon" type="image/png" href="<?= $base ?>assets/img/logo.png">
 <link rel="stylesheet" href="<?= $base ?>assets/css/style.css">
 </head>
 <body data-home="<?= e($base) ?>index.php">
@@ -66,7 +66,7 @@ $curUri  = urlencode($_SERVER['REQUEST_URI'] ?? ($base . 'index.php'));
   <!-- ================= Sidebar ================= -->
   <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
     <a class="sidebar-brand" href="<?= $base ?>index.php">
-      <span class="brand-mark"><img src="<?= $base ?>assets/img/logo.svg" alt="SwiftStore"></span>
+      <span class="brand-mark"><img src="<?= $base ?>assets/img/logo.png" alt="SwiftStore"></span>
       <span class="brand-name">SwiftStore</span>
     </a>
 
