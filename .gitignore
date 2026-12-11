@@ -1,0 +1,32 @@
+# OS & editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Dependency & tooling
+node_modules/
+vendor/
+composer.phar
+
+# Konfigurasi lokal / rahasia
+.env
+.env.*
+config/*.local.php
+
+# Upload pengguna bersifat privat (foto akun, bukti pembayaran, bukti sengketa).
+# Folder tetap ada lewat .gitkeep / .htaccess, tetapi isinya tidak di-commit.
+assets/uploads/*
+!assets/uploads/.gitkeep
+!assets/uploads/payments/
+
+assets/uploads/payments/*
+!assets/uploads/payments/.htaccess
+
+# File sementara
+*.tmp
+*.bak
+*.log
+*.zip
